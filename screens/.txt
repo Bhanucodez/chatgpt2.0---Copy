@@ -1,0 +1,10 @@
+<View style={styles.container}>
+          <Text style={styles.Title}>Welcome to ChatGpt 2.0</Text>
+          <TextInput 
+            style={styles.name} 
+            placeholder="Enter your name..." 
+            value={name}
+            onChangeText={setName}
+          />
+          <TouchableOpacity style={styles.button} onPress={() => navigation.navigate('Chat')}><Text>Get Started!</Text></TouchableOpacity>
+        </View>
